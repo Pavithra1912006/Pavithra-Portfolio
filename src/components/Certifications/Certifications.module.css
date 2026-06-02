@@ -1,0 +1,28 @@
+.s{background:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.25rem}
+.card{display:flex;flex-direction:column;overflow:hidden;position:relative;transition:var(--t)}
+.card:hover{border-color:rgba(57,255,20,0.25);transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,0.3)}
+.cardTop{display:flex;justify-content:space-between;align-items:center;padding:0.85rem 1.25rem;border-bottom:1px solid var(--border);background:var(--bg2)}
+.icon{font-size:1.4rem}
+.num{font-family:var(--font-d);font-size:1rem;color:var(--muted);letter-spacing:2px}
+.body{padding:1.25rem;flex:1}
+.issuer{font-size:0.65rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:0.5rem}
+.title{font-size:0.88rem;font-weight:700;color:var(--white);line-height:1.4}
+.footer{display:flex;justify-content:space-between;align-items:center;padding:0.75rem 1.25rem;border-top:1px solid var(--border)}
+.badge{font-size:0.62rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:0.2rem 0.55rem;border-radius:2px;border:1px solid}
+.arrow{font-size:0.9rem;color:var(--muted);transition:transform 0.2s,color 0.2s}
+.card:hover .arrow{transform:translateX(4px);color:var(--neon)}
+.glow{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);width:60%;height:40px;opacity:0;filter:blur(20px);transition:opacity 0.3s;pointer-events:none}
+.card:hover .glow{opacity:0.15}
+
+@media(max-width:600px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .body{padding:1rem}
+  .cardTop{padding:0.75rem 1rem}
+  .footer{padding:0.6rem 1rem}
+  .title{font-size:0.82rem}
+}
+
+@media(max-width:400px){
+  .grid{grid-template-columns:1fr}
+}

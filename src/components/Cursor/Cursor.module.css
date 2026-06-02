@@ -1,0 +1,25 @@
+.dot {
+  position: fixed;
+  top: -5px; left: -5px;
+  width: 10px; height: 10px;
+  background: var(--neon);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99999;
+  will-change: transform;
+  box-shadow: 0 0 10px var(--neon);
+}
+.ring {
+  position: fixed;
+  top: -22px; left: -22px;
+  width: 44px; height: 44px;
+  border: 1.5px solid var(--neon);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 99998;
+  will-change: transform;
+  transition: width .3s, height .3s, top .3s, left .3s;
+  opacity: 0.6;
+}
+.ring.grow { width: 60px; height: 60px; top: -30px; left: -30px; opacity: 1; background: rgba(57,255,20,0.05); }
+@media (max-width: 768px) { .dot, .ring { display: none; } }

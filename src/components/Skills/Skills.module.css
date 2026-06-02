@@ -1,0 +1,15 @@
+.s{background:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:1.25rem}
+.catCard{padding:1.75rem;transition:var(--t)}
+.catCard:hover{border-color:rgba(57,255,20,0.3);box-shadow:0 0 30px rgba(57,255,20,0.06);transform:translateY(-4px)}
+.catHeader{display:flex;align-items:center;gap:0.75rem;margin-bottom:1.25rem;padding-bottom:1rem;border-bottom:1px solid var(--border)}
+.catIcon{font-size:1.4rem}
+.catLabel{font-size:0.88rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--neon)}
+.skillList{display:flex;flex-direction:column;gap:0.85rem}
+.skillItem{}
+.skillTop{display:flex;justify-content:space-between;align-items:center;margin-bottom:0.4rem}
+.skillName{font-size:0.85rem;font-weight:600;color:var(--off)}
+.skillPct{font-family:var(--font-d);font-size:1rem;color:var(--neon);letter-spacing:1px;text-shadow:var(--neon-glow)}
+.track{height:3px;background:rgba(255,255,255,0.06);border-radius:2px;overflow:hidden}
+.fill{height:100%;background:linear-gradient(90deg,var(--neon2),var(--neon));box-shadow:0 0 6px var(--neon);transition:width 1.3s cubic-bezier(0.4,0,0.2,1)}
+@media(max-width:600px){.grid{grid-template-columns:1fr}}

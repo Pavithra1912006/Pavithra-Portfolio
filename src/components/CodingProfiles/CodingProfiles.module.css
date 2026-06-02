@@ -1,0 +1,44 @@
+.s{background:var(--bg2)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.card{display:flex;flex-direction:column;text-decoration:none;color:inherit;position:relative;overflow:hidden;transition:var(--t)}
+.card:hover{border-color:rgba(57,255,20,0.25);transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,0,0,0.3)}
+.top{display:flex;justify-content:space-between;align-items:center;padding:0.85rem 1.25rem;border-bottom:1px solid var(--border);background:var(--bg)}
+.platformRow{display:flex;align-items:center;gap:0.6rem}
+.pIcon{font-size:1.3rem}
+.platform{font-family:var(--font-d);font-size:1.4rem;color:var(--white);letter-spacing:1px}
+.dot{width:10px;height:10px;border-radius:50%;animation:pulse 2s ease-in-out infinite;flex-shrink:0}
+.body{padding:1.25rem;flex:1}
+.handle{font-size:0.75rem;font-weight:700;letter-spacing:1px;font-family:var(--font-m);margin-bottom:0.6rem;display:block}
+.desc{font-size:0.8rem;color:var(--muted);line-height:1.65}
+.statsRow{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.stat{padding:0.75rem 0.4rem;text-align:center;border-right:1px solid var(--border);display:flex;flex-direction:column;gap:0.12rem}
+.stat:last-child{border-right:none}
+.statV{font-family:var(--font-d);font-size:1.1rem;letter-spacing:1px}
+.statL{font-size:0.58rem;font-weight:700;letter-spacing:0.5px;text-transform:uppercase;color:var(--muted)}
+.footer{padding:0.75rem 1.25rem}
+.visit{font-size:0.7rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--neon);transition:letter-spacing 0.2s}
+.card:hover .visit{letter-spacing:2.5px}
+.glow{position:absolute;bottom:-20px;left:50%;transform:translateX(-50%);width:70%;height:40px;opacity:0;filter:blur(20px);transition:opacity 0.3s;pointer-events:none}
+.card:hover .glow{opacity:0.12}
+
+/* Tablet */
+@media(max-width:900px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+}
+
+/* Mobile */
+@media(max-width:600px){
+  .grid{grid-template-columns:1fr}
+  .statsRow{grid-template-columns:repeat(3,1fr)}
+  .top{padding:0.75rem 1rem}
+  .body{padding:0.85rem 1rem}
+  .footer{padding:0.6rem 1rem}
+  .platform{font-size:1.2rem}
+}
+
+@media(max-width:360px){
+  .statV{font-size:0.95rem}
+  .statL{font-size:0.55rem}
+  .platform{font-size:1rem}
+  .desc{font-size:0.75rem}
+}
